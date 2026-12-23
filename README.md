@@ -3,13 +3,13 @@
     <img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=35&center=true&vCenter=true&width=500&height=70&duration=4000&lines=Hello+Everyone!!🚀;+I+am+Anusri+Karmokar😁;+Welcome+to+my+Profile!💻" />  
                
 <h3 align="center">   
-    <font color="blue">Enthusiastic Computer Science Student 👩🏻‍🎓| 2nd year 👩🏻‍💻| UI/UX Designer🎨</font>    
+    <font color="blue">Enthusiastic Computer Science Student 👩🏻‍🎓| 4th year 👩🏻‍💻| UI/UX Designer🎨</font>    
 </h3>     
         
 <div align="center">   
     <p><font color="blue">👨‍💻 I live in Mumbai🇮🇳</font></p>         
     <p><font color="blue">🧑🏻‍🎓 I'm passionate about UI/UX Designing and  Visual Arts</font></p>  
-    <p><font color="blue">👨‍💻 Second-year B.Tech student at ITM Skills University x Lets Upgrade</font></p>
+    <p><font color="blue">👨‍💻 fOURTH-year B.Tech student at ITM Skills University x Lets Upgrade</font></p>
     <p><font color="blue">🚀 Exploring the world of tech</font></p>  
     <p><font color="blue">🌱 Currently diving deep into Adobe and NextJS</font></p>  
 </div>
