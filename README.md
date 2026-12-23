@@ -9,7 +9,7 @@
 <div align="center">   
     <p><font color="blue">👨‍💻 I live in Mumbai🇮🇳</font></p>         
     <p><font color="blue">🧑🏻‍🎓 I'm passionate about UI/UX Designing and  Visual Arts</font></p>  
-    <p><font color="blue">👨‍💻 fOURTH-year B.Tech student at ITM Skills University x Lets Upgrade</font></p>
+    <p><font color="blue">👨‍💻 Fourth-year B.Tech student at ITM Skills University x Lets Upgrade</font></p>
     <p><font color="blue">🚀 Exploring the world of tech</font></p>  
     <p><font color="blue">🌱 Currently diving deep into Adobe and NextJS</font></p>  
 </div>
